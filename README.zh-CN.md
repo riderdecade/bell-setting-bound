@@ -32,13 +32,13 @@
 >   中的定理，是在 [`QuantumBellModel.lean`](BellSettingBound/QuantumBellModel.lean)
 >   的定义下证明的，由 lean 机械验证；公理审计只出现 `propext`、
 >   `Classical.choice`、`Quot.sound`。
-> - **还没有任何人检查：**这些定义（用有限复矩阵表示态与测量；共同权重的局部模型；
+> - <strong>还没有任何人检查：</strong>这些定义（用有限复矩阵表示态与测量；共同权重的局部模型；
 >   删除一个 Bob 设置）是否就是 Cruzeiro 与 Gisin 所问的问题，以及是否与 Left to Solve
 >   使用的形式命题一致。目前没有人类专家审查过，我们也没有把它们与 Left to Solve
 >   的命题文件逐项对照。
-> - **不属于本仓库：**上界 `K`，以及无信号行为的尖锐性，是原论文的结果，这里没有重新证明
+> - <strong>不属于本仓库：</strong>上界 `K`，以及无信号行为的尖锐性，是原论文的结果，这里没有重新证明
 >   或形式化。
-> - **不主张优先权：**我们没有确认优先权，Left to Solve 上的条目也没有经过其维护者审查。
+> - <strong>不主张优先权：</strong>我们没有确认优先权，Left to Solve 上的条目也没有经过其维护者审查。
 
 ## 问题是什么
 
