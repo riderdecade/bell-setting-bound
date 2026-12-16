@@ -1,7 +1,5 @@
 # 量子关联的 Bell 局部性设置数上界是尖锐的
 
-[![CI](https://github.com/OWNER/bell-setting-bound/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/bell-setting-bound/actions/workflows/ci.yml)
-
 **来自 Zambrini Cruzeiro 与 Gisin（arXiv:2611.37893）的开放问题** · 使用 lean 4 与 Mathlib 形式化
 
 [English](README.md)
@@ -73,7 +71,7 @@ Left to Solve 页面从 `1` 开始，这不改变命题。
 `git`、`bash`，以及约 10 GB 的磁盘空间。
 
 ```sh
-git clone <this repository> bell-setting-bound
+git clone https://github.com/riderdecade/bell-setting-bound.git bell-setting-bound
 cd bell-setting-bound
 scripts/verify.sh
 ```

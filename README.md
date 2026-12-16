@@ -1,7 +1,5 @@
 # Quantum sharpness of the Bell setting bound
 
-[![CI](https://github.com/OWNER/bell-setting-bound/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/bell-setting-bound/actions/workflows/ci.yml)
-
 **Open problem from Zambrini Cruzeiro and Gisin (arXiv:2611.37893)** · formalized in lean 4 with Mathlib
 
 [中文说明](README.zh-CN.md)
@@ -84,7 +82,7 @@ You need [elan](https://github.com/leanprover/elan) (it installs the pinned lean
 version automatically), `git`, `bash`, and about 10 GB of free disk space.
 
 ```sh
-git clone <this repository> bell-setting-bound
+git clone https://github.com/riderdecade/bell-setting-bound.git bell-setting-bound
 cd bell-setting-bound
 scripts/verify.sh
 ```
