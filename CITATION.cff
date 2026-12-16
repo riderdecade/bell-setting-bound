@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Quantum sharpness of the Bell setting bound: a lean 4 formalization"
+type: software
+authors:
+  - name: "Nobody"
+repository-code: "https://github.com/OWNER/bell-setting-bound"
+license: Apache-2.0
+keywords:
+  - Bell nonlocality
+  - Bell inequalities
+  - quantum correlations
+  - locality
+  - lean 4
+references:
+  - type: article
+    title: "How many settings can a tight Bell inequality require?"
+    authors:
+      - family-names: "Zambrini Cruzeiro"
+        given-names: "Emmanuel"
+      - family-names: "Gisin"
+        given-names: "Nicolas"
+    year: 2026
+    notes: "arXiv:2611.37893v1"
+    url: "https://arxiv.org/abs/2611.37893"
