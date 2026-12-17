@@ -73,7 +73,7 @@ Left to Solve 页面从 $`1`$ 开始，这不改变命题。
 ```sh
 git clone https://github.com/riderdecade/bell-setting-bound.git bell-setting-bound
 cd bell-setting-bound
-scripts/verify.sh
+bash scripts/verify.sh
 ```
 
 脚本会下载预编译的 Mathlib，然后

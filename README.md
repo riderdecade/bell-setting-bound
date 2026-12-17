@@ -84,7 +84,7 @@ version automatically), `git`, `bash`, and about 10 GB of free disk space.
 ```sh
 git clone https://github.com/riderdecade/bell-setting-bound.git bell-setting-bound
 cd bell-setting-bound
-scripts/verify.sh
+bash scripts/verify.sh
 ```
 
 The script downloads prebuilt Mathlib, then
